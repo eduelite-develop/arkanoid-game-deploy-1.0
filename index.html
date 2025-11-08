@@ -1,0 +1,78 @@
+<style>
+
+#template-name {
+    
+    font-size: 2em;         /* Same font size as h1 */
+    font-weight: bold;      /* Make the text bold */
+    line-height: 1.2;       /* Adjust line height */
+    color: #333;            /* Set text color */
+    margin: 0 0 0.5em 0;    /* Margin around the text */
+}
+
+#template-description {
+    /* Existing styles */
+}
+
+#template-version {
+    /* Existing styles */
+}
+
+/* New styles for the styled div */
+#styled-div {
+    border: 2px dashed #000; /* Dashed border */
+    border-radius: 10px;     /* Rounded corners */
+    padding: 10px;           /* Optional: add some padding */
+    margin: 10px 0;          /* Optional: add some margin */
+    background-color: #f9f9f9; /* Optional: add a background color */
+}
+
+#container {
+    
+    padding: 10px;           /* Optional: add some padding */
+    margin: 30px 0;          /* Optional: add some margin */
+    
+
+}
+
+</style>
+
+<div id="container">
+
+<h1>React Version: <span id="react-version"></span></h1>
+
+<div id="template-name">Loading...</div>
+
+<div id="template-description">Loading...</div>
+
+<div  id="template-version">Loading...</div>
+
+<div id="styled-div">
+
+<react-react3b7e8fbb9a1440b382b9362689d70407  debug="true"></react-react3b7e8fbb9a1440b382b9362689d70407>
+<script src="./bundle.js"></script>
+
+</div>
+
+</div>
+
+<!-- Inline JavaScript to set the template name -->
+<script>
+    // Define the template object
+    var template={
+  "name" : "Arkanoid Game (React Phaser Version)",
+  "description" : "Arkanoid is a classic arcade game where you control a paddle to bounce a ball and break rows of colorful bricks. Use precise timing, quick reflexes, and power-ups to clear each stage and rack up points!",
+  "version" : "1.0"
+};
+
+    // Get the element where you want to display the name
+    var nameElement = document.getElementById('template-name');
+    nameElement.textContent = template.name;
+
+    var descriptionElement = document.getElementById('template-description');
+    descriptionElement.textContent = template.description;
+
+    var versionElement = document.getElementById('template-version');
+    versionElement.textContent = 'Version: ' +  template.version;
+
+
+</script>
